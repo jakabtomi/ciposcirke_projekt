@@ -567,7 +567,7 @@ function getSkin() { var id = lsGet("melyviz:skin") || "sarga", k = SKINS.filter
 
 /* ======== RANGLISTA (közös: Cloudflare Worker, előnézetben: db, egyébként csak ezen az eszközön) ======== */
 /* Ide írd a ranglista-szerver (leaderboard-worker.js) címét. Üresen hagyva a ranglista csak ezen az eszközön látszik. */
-var LB_URL = "ciposcirke-projekt.jakabtomi007.workers.dev";
+var LB_URL = "rakillio-lb.jakabtomi007.workers.dev";
 function cid() { var c = null; try { c = localStorage.getItem("melyviz:cid"); } catch (e) {} if (!c) { c = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); try { localStorage.setItem("melyviz:cid", c); } catch (e) {} } return c; }
 function cleanName(s) { return String(s || "").replace(/[^\p{L}\p{N} _.\-]/gu, "").trim().slice(0, 14); }
 var lbBackendP = null;
